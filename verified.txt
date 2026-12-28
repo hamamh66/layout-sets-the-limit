@@ -1,0 +1,6 @@
+N=7 family=cross squares=361 hexagon>=0.538937 free layout<=0.481863 reduction>=0.10590
+N=7 family=cross squares=361 hexagon>=0.538937 open cross<=0.527008 reduction>=0.02213
+N=7 family=ring squares=372 hexagon>=0.538024 free layout<=0.515561 reduction>=0.04175
+N=7 family=ring squares=372 hexagon>=0.538024 open cross<=0.569196 reduction>=-0.05794
+N=19 family=cross squares=736 hexagon>=0.272087 free layout<=0.210203 reduction>=0.22744
+N=19 family=ring squares=719 hexagon>=0.270771 free layout<=0.241468 reduction>=0.10822

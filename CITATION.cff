@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the archived software version used in your work."
+title: "Layout sets the limit — Phase-only beam shaping with coherent laser arrays (replication software)"
+authors:
+  - family-names: Hamam
+    given-names: H.
+version: 1.0.0
+date-released: 2026-12-28
+license: MIT
+repository-code: "https://github.com/hamamh66/layout-sets-the-limit"
+doi: "10.5281/zenodo.25724696"
